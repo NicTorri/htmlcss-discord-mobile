@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.debug {
+  border: 1pz solid red;
+}
+
+body {
+  width: 512px;
+}
+
+header img {
+  display: block;
+  width: 100%;
+}
+
+main {
+  background-color: rgb(32, 35, 120);
+  margin: 0;
+  padding: 0 0 1px 0;
+}
+
+div > * + * {
+  margin-top: 10px;
+}
+
+.intro {
+  text-align: center;
+  width: 370px;
+  margin: auto auto;
+  padding-top: 40px;
+  font-weight: 150;
+}
+
+.intro > * + * {
+  margin-top: 20px;
+}
+
+.card {
+  background-color: rgb(95, 100, 204);
+  color: white;
+  width: 450px;
+  height: auto;
+  border-radius: 30px;
+  margin: 70px auto;
+  padding: 60px 40px;
+  position: relative;
+
+  background-image: url(/00.Assets/img/background.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+h2 {
+  text-transform: uppercase;
+  font-family: "Sigmar", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 38px;
+  line-height: 1;
+  color: white;
+}
+
+.icon-over {
+  width: 130px;
+  position: absolute;
+  top: -70px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+p {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  color: white;
+  font-size: 18px;
+}
+
+video {
+  width: 370px;
+  border-radius: 30px;
+  margin-top: 20px;
+}
+
+button {
+  width: 370px;
+  height: 60px;
+  border-radius: 20px;
+  border: 0;
+  color: black;
+  background-color: white;
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.OpenDiscord {
+  background-color: rgb(93, 101, 209);
+  color: white;
+}
+
+.download svg {
+  margin-right: 8px;
+  vertical-align: middle;
+}
